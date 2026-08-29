@@ -13,6 +13,9 @@ static int settings_load(app_settings_t *settings);
 
 int main(int argc, char *argv[]) {
 #ifdef TARGET_WEBOS
+    if (getenv("SDL_GAMECONTROLLER_IGNORE_DEVICES") == NULL) {
+        setenv("SDL_GAMECONTROLLER_IGNORE_DEVICES", "0x9998/0x9998", 0);
+    }
     if (getenv("EGL_PLATFORM") == NULL) {
         setenv("EGL_PLATFORM", "wayland", 0);
     }
