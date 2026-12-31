@@ -39,3 +39,7 @@ Download DEB from [Latest release](https://github.com/mariotaku/moonlight-tv/rel
 
 * [moonlight-embedded](https://github.com/irtimmer/moonlight-embedded), for original libgamestream and decoder
   components
+
+## Custom webOS build
+
+Filters the LG Smart Remote to prevent phantom gamepad detection.
